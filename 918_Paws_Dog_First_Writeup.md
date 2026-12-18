@@ -7,6 +7,8 @@ PetFinder.my — AI Fur Good | Main Track and Community Engagement Award
 
 **Entry image:** the single Maple portrait QR. [Open the exact QR destination](https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo) · [Create a pet QR](https://paws-visual-qr-918.nine1eight.chatgpt.site/)
 
+[Watch the 918 Paws demo on YouTube (2:48)](https://www.youtube.com/watch?v=sfCevcEc3fE)
+
 ## 1. Turn affection into action
 
 A photograph is often the first connection a person makes with a rescue animal. That connection should lead directly to help, without requiring a supporter to search for a donation page. What if the animal’s photograph itself were the code?

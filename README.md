@@ -2,7 +2,9 @@
 
 [![Scan Maple to open the demo campaign](assets/918_Paws_Dog_Entry_QR.png)](https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo)
 
- [Maple portrait QR](assets/918_Paws_Dog_Entry_QR.png). The code opens https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo. The campaign links to the full public generator. See the [dog-first writeup](918_Paws_Dog_First_Writeup.md).
+[Watch the 918 Paws demo on YouTube (2:48)](https://www.youtube.com/watch?v=sfCevcEc3fE)
+
+[Maple portrait QR](assets/918_Paws_Dog_Entry_QR.png). The code opens https://paws-visual-qr-918.nine1eight.chatgpt.site/c/maple-demo. The campaign links to the full public generator. See the [dog-first writeup](918_Paws_Dog_First_Writeup.md).
 
 Live application: https://paws-visual-qr-918.nine1eight.chatgpt.site/
 
